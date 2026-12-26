@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/Meeting.csproj
+!/Program.cs
+!/compare.py
+!/setup.py
+!/setup-ai.cmd
+!/NAudio-LICENSE.txt
